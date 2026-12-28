@@ -1,0 +1,46 @@
+﻿=== 24h Mixed Property Patrol [full_agent] ===
+ONE-SENTENCE SUMMARY: Across 22 telemetry-fused frames (08:10–00:10), SentinelDock observed a Blue Ford F150 entered 2 times, and raised 2 high/critical alert(s) led by 'Drone Battery Critical — Recommend RTH' at Fuel Storage (00:06).
+
+--- EVENT LOGS (16) ---
+  • Blue Ford F150 entering at main gate, 08:14.
+  • Blue Ford F150 spotted at north garage, 08:15.
+  • Blue Ford F150 exiting at main gate, 08:18.
+  • Delivery Van entering at loading bay, 09:05.
+  • Delivery Courier (high-vis vest) delivering at loading bay, 09:06.
+  • Brown Dog moving at central courtyard, 09:15.
+  • Red Pickup Truck at outside perimeter, 10:02.
+  • Blue Ford F150 entering at main gate, 11:58. [Visit #2]
+  • Blue Ford F150 spotted at north garage, 12:00. [Visit #2]
+  • Ambiguous Silhouette at perimeter fence north, 16:12.
+  • Person (dark hoodie) loitering at main gate, 00:01.
+  • Person (dark hoodie) loitering at main gate, 00:02.
+  • Person (dark hoodie) loitering at main gate, 00:03.
+  • Person (dark hoodie) moving at central courtyard, 00:04.
+  • Low Battery (18%) at fuel storage, 00:06.
+  • Low Battery (16%) at central courtyard, 00:08.
+
+--- ALERTS (3) ---
+  [LOW     ] ALT-001 (R-CTX-REPEAT-VEHICLE) Blue Ford F150 returned to Main Gate, 11:58 (visit #2 today).
+             Action: Log repeat visit for owner review; no urgent dispatch required during daytime.
+  [HIGH    ] ALT-002 (R-SEC-LOITER-NIGHT) Person (dark hoodie) loitering at Main Gate, 00:01.
+             Action: Trigger spotlight/audio deterrence warning and notify property security.
+  [CRITICAL] ALT-003 (R-SAFE-BATTERY) Drone battery at 18% while airborne over Fuel Storage, 00:06.
+             Action: Recommend immediate Return-to-Dock (RTH) and notify the operator for confirmation (prototype does not execute MAVLink or dock flight commands).
+
+--- UNIQUE ENTITY TRACKS (5) ---
+  ENT-001 Blue Ford F150: 2 visit(s), 5 sighting(s), zones=['main_gate', 'garage', 'main_gate', 'garage']
+  ENT-002 Delivery Van [parcel logo]: 1 visit(s), 1 sighting(s), zones=['loading_bay']
+  ENT-003 Delivery Courier (high-vis vest): 1 visit(s), 1 sighting(s), zones=['loading_bay']
+  ENT-004 Brown Dog: 1 visit(s), 1 sighting(s), zones=['courtyard']
+  ENT-005 Person (dark hoodie): 1 visit(s), 4 sighting(s), zones=['main_gate', 'courtyard']
+
+--- HYBRID SEARCH: 'show all truck events' ---
+  F#09 (10:02) [0.52 = bm25:0.89 vec:0.31] Red pickup truck passing on public road outside perimeter.
+  F#03 (08:14) [0.37 = bm25:0.64 vec:0.10] Blue Ford F150 entering at main gate.
+  F#04 (08:15) [0.37 = bm25:0.65 vec:0.10] Blue Ford F150 parked at north garage.
+  F#11 (12:00) [0.37 = bm25:0.64 vec:0.10] Blue Ford F150 spotted at garage.
+  F#05 (08:18) [0.37 = bm25:0.64 vec:0.09] Blue Ford F150 exiting via main gate.
+
+--- GROUNDED Q&A: 'How many times did the blue Ford F150 enter?' ---
+  [grounded] Blue Ford F150 [ENT-001] entered 2 distinct time(s) across 5 frame sighting(s). Visit #1: 08:14–08:18 (main_gate, garage, dwell 240s); Visit #2: 11:58–12:00 (main_gate, garage, dwell 120s).
+  Citations: ['Visit #1 · F#3 (08:14)', 'Visit #2 · F#10 (11:58)']

@@ -1,0 +1,66 @@
+﻿python : test_ablation_benchmark_full_agent_outperforms_baseline 
+(test_drone_agent.TestDroneSecurityAgent.test_ablation_benchmark_full_agent_outperforms_baseline) ... ok
+At line:1 char:393
++ ... agent\src"; python -m unittest discover -s "C:\Users\PC\.gemini\antig ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_ablation_b...aseline) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_adversarial_gauntlet_preserves_fuel_zone_recall 
+(test_drone_agent.TestDroneSecurityAgent.test_adversarial_gauntlet_preserves_fuel_zone_recall) ... ok
+test_alert_raised_at_midnight_main_gate_loitering 
+(test_drone_agent.TestDroneSecurityAgent.test_alert_raised_at_midnight_main_gate_loitering) ... ok
+test_benchmark_security_health_totals_consistent 
+(test_drone_agent.TestDroneSecurityAgent.test_benchmark_security_health_totals_consistent) ... ok
+test_blue_ford_f150_entered_twice_not_four_times 
+(test_drone_agent.TestDroneSecurityAgent.test_blue_ford_f150_entered_twice_not_four_times) ... ok
+test_clear_frame_creates_no_phantom_detections 
+(test_drone_agent.TestDroneSecurityAgent.test_clear_frame_creates_no_phantom_detections) ... ok
+test_custom_low_battery_disabled_when_docked 
+(test_drone_agent.TestDroneSecurityAgent.test_custom_low_battery_disabled_when_docked) ... ok
+test_dynamic_frame_injection_updates_index_and_alerts 
+(test_drone_agent.TestDroneSecurityAgent.test_dynamic_frame_injection_updates_index_and_alerts) ... ok
+test_empty_input_graceful (test_drone_agent.TestDroneSecurityAgent.test_empty_input_graceful) ... ok
+test_evaluation_dedup_evidence_frames_no_double_count 
+(test_drone_agent.TestDroneSecurityAgent.test_evaluation_dedup_evidence_frames_no_double_count) ... ok
+test_evaluation_separates_security_from_drone_health 
+(test_drone_agent.TestDroneSecurityAgent.test_evaluation_separates_security_from_drone_health) ... ok
+test_index_search_by_object_synonym_time_and_zone 
+(test_drone_agent.TestDroneSecurityAgent.test_index_search_by_object_synonym_time_and_zone) ... ok
+test_low_battery_emergency_triggers_rth_recommendation 
+(test_drone_agent.TestDroneSecurityAgent.test_low_battery_emergency_triggers_rth_recommendation) ... ok
+test_midnight_loitering_deduplicated_across_four_frames 
+(test_drone_agent.TestDroneSecurityAgent.test_midnight_loitering_deduplicated_across_four_frames) ... ok
+test_midnight_wrap_time_window_filter (test_drone_agent.TestDroneSecurityAgent.test_midnight_wrap_time_window_filter) 
+... ok
+test_missing_telemetry_degrades_gracefully 
+(test_drone_agent.TestDroneSecurityAgent.test_missing_telemetry_degrades_gracefully) ... ok
+test_motion_blur_quality_gating_drops_confidence 
+(test_drone_agent.TestDroneSecurityAgent.test_motion_blur_quality_gating_drops_confidence) ... ok
+test_multi_zone_intrusion_escalates_to_critical 
+(test_drone_agent.TestDroneSecurityAgent.test_multi_zone_intrusion_escalates_to_critical) ... ok
+test_parked_orbit_resighting_counts_as_one_visit 
+(test_drone_agent.TestDroneSecurityAgent.test_parked_orbit_resighting_counts_as_one_visit) ... ok
+test_qa_empty_question_abstains (test_drone_agent.TestDroneSecurityAgent.test_qa_empty_question_abstains) ... ok
+test_qa_followups_grounded_with_citations_and_abstention 
+(test_drone_agent.TestDroneSecurityAgent.test_qa_followups_grounded_with_citations_and_abstention) ... ok
+test_qa_one_sentence_summary_mentions_repeat_f150 
+(test_drone_agent.TestDroneSecurityAgent.test_qa_one_sentence_summary_mentions_repeat_f150) ... ok
+test_repeat_f150_alt001_emits_at_f10_and_merges_f11 
+(test_drone_agent.TestDroneSecurityAgent.test_repeat_f150_alt001_emits_at_f10_and_merges_f11) ... ok
+test_smoke_plume_escalates_to_critical_with_wind_and_battery 
+(test_drone_agent.TestDroneSecurityAgent.test_smoke_plume_escalates_to_critical_with_wind_and_battery) ... ok
+test_smoke_plume_tracked_as_single_hazard_episode 
+(test_drone_agent.TestDroneSecurityAgent.test_smoke_plume_tracked_as_single_hazard_episode) ... ok
+test_truck_logged_correctly_at_garage_1200 
+(test_drone_agent.TestDroneSecurityAgent.test_truck_logged_correctly_at_garage_1200) ... ok
+test_twin_blue_trucks_not_merged (test_drone_agent.TestDroneSecurityAgent.test_twin_blue_trucks_not_merged) ... ok
+test_unknown_objects_and_missing_qa_evidence_abstain 
+(test_drone_agent.TestDroneSecurityAgent.test_unknown_objects_and_missing_qa_evidence_abstain) ... ok
+test_wildlife_and_outside_perimeter_suppressed 
+(test_drone_agent.TestDroneSecurityAgent.test_wildlife_and_outside_perimeter_suppressed) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.212s
+
+OK

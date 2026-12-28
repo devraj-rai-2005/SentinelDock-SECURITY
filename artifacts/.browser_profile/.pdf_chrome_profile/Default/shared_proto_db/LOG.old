@@ -1,0 +1,5 @@
+2026/12/28-12:40:21.651 6fdc Recovering log #9
+2026/12/28-12:40:21.651 6fdc Level-0 table #11: started
+2026/12/28-12:40:21.653 6fdc Level-0 table #11: 3913 bytes OK
+2026/12/28-12:40:21.664 6fdc Delete type=0 #9
+2026/12/28-12:40:21.664 6fdc Delete type=3 #7
